@@ -1,4 +1,4 @@
-package com.quota.backend.model;
+package com.quota.backend.resource;
 
 public enum ResourceType {
     ROOM(),

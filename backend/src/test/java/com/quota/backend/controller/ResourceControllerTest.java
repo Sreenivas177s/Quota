@@ -4,6 +4,7 @@ import java.time.ZoneId;
 import java.util.List;
 import java.util.UUID;
 
+import com.quota.backend.resource.ResourceController;
 import org.junit.jupiter.api.Test;
 import static org.mockito.Mockito.when;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -15,9 +16,9 @@ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilder
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
-import com.quota.backend.model.Resource;
-import com.quota.backend.model.ResourceType;
-import com.quota.backend.service.ResourceService;
+import com.quota.backend.resource.Resource;
+import com.quota.backend.resource.ResourceType;
+import com.quota.backend.resource.ResourceService;
 
 @WebMvcTest(ResourceController.class)
 public class ResourceControllerTest {

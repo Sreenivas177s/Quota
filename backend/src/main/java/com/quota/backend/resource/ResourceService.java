@@ -1,15 +1,14 @@
-package com.quota.backend.service;
+package com.quota.backend.resource;
 
 import java.util.List;
 import java.util.UUID;
 
+import com.quota.backend.common.annotation.LogExecutedTime;
 import org.springframework.stereotype.Service;
-
-import com.quota.backend.model.Resource;
-import com.quota.backend.repository.ResourceRepository;
 
 @Service 
 public class ResourceService {
+    @LogExecutedTime
     public List<Resource> getResources() {
         return ResourceRepository.getResources();
     }

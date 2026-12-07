@@ -1,13 +1,10 @@
-package com.quota.backend.repository;
+package com.quota.backend.resource;
 
 import java.time.ZoneId;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.UUID;
-
-import com.quota.backend.model.Resource;
-import com.quota.backend.model.ResourceType;
 
 public class ResourceRepository {
     
